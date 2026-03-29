@@ -15,8 +15,8 @@ module.exports = {
         'dusty-rose': '#C99E9E',
       },
       fontFamily: {
-        sans: ['var(--font-poppins)', 'sans-serif'],
-        serif: ['var(--font-playfair)', 'serif'],
+        sans: ['Poppins', 'system-ui', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
       },
     },
   },

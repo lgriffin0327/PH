@@ -1,18 +1,5 @@
 import './globals.css'
-import { Poppins, Playfair_Display } from 'next/font/google'
-import Header from './components/Header'
-import Footer from './components/Footer'
-
-const poppins = Poppins({ 
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-  variable: '--font-poppins',
-})
-
-const playfair = Playfair_Display({ 
-  subsets: ['latin'],
-  variable: '--font-playfair',
-})
+import LayoutShell from './components/LayoutShell'
 
 export const metadata = {
   title: "Pastor's Heart Counseling",
@@ -37,17 +24,19 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${playfair.variable}`}>
+    <html lang="en">
       <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+          rel="stylesheet"
+        />
         <meta property="og:image" content="/og.png" />
         <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
       </head>
-      <body className={`${poppins.className} flex flex-col min-h-screen`}>
-        <Header />
-        <main className="flex-grow">{children}</main>
-        <Footer />
+      <body className="font-sans flex flex-col min-h-screen">
+        <LayoutShell>{children}</LayoutShell>
       </body>
     </html>
   )
