@@ -7,6 +7,10 @@ const nextConfig = {
         source: '/sitemap.xml',
         destination: '/api/sitemap',
       },
+      {
+        source: '/card',
+        destination: '/pastors-heart-card.html',
+      },
     ]
   },
 }
